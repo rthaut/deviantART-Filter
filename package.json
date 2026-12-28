@@ -64,7 +64,7 @@
     "react-dropzone": "14.2.3",
     "react-router-dom": "6.30.6",
     "react-use": "17.6.1",
-    "semver": "7.8.5",
+    "semver": "7.8.6",
     "webextension-polyfill": "^0.12.0"
   },
   "devDependencies": {
@@ -80,7 +80,7 @@
     "npm-run-all": "^4.1.5",
     "prettier": "^3.9.6",
     "vite": "^8.3.1",
-    "web-ext": "^10.5.0",
+    "web-ext": "^10.10.0",
     "wxt": "^0.21.4",
     "yaml": "^2.9.1"
   },
